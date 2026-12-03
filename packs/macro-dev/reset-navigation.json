@@ -1,8 +1,9 @@
 {
-	"_id": "TbM9YTFRJKceVZ9z",
-	"name": "Reset Navigation",
-	"type": "script",
-	"img": "icons/svg/cancel.svg",
-	"scope": "global",
-	"folder": null
+  "_id": "TbM9YTFRJKceVZ9z",
+  "name": "Reset Navigation",
+  "type": "script",
+  "img": "icons/svg/cancel.svg",
+  "scope": "global",
+  "folder": null,
+  "ENG_name": "Reset Navigation"
 }

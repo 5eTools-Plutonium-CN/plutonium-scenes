@@ -1,8 +1,9 @@
 {
-	"_id": "MltPopNCQry4kSjw",
-	"name": "Rescale Walls - Basic - Increment",
-	"type": "script",
-	"img": "icons/svg/upgrade.svg",
-	"scope": "global",
-	"folder": null
+  "_id": "MltPopNCQry4kSjw",
+  "name": "调整墙壁 - 基础 - 增量",
+  "type": "script",
+  "img": "icons/svg/upgrade.svg",
+  "scope": "global",
+  "folder": null,
+  "ENG_name": "Rescale Walls - Basic - Increment"
 }

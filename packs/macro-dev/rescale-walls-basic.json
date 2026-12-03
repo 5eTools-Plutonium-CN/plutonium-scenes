@@ -1,8 +1,9 @@
 {
-	"_id": "NGl4xKiLUnhEGKdx",
-	"name": "Rescale Walls - Basic",
-	"type": "script",
-	"img": "icons/svg/castle.svg",
-	"scope": "global",
-	"folder": null
+  "_id": "NGl4xKiLUnhEGKdx",
+  "name": "Rescale Walls - Basic",
+  "type": "script",
+  "img": "icons/svg/castle.svg",
+  "scope": "global",
+  "folder": null,
+  "ENG_name": "Rescale Walls - Basic"
 }

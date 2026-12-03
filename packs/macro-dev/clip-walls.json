@@ -1,8 +1,9 @@
 {
-	"_id": "w2fHAdwUdylDVrI7",
-	"name": "Clip Walls",
-	"type": "script",
-	"img": "icons/svg/castle.svg",
-	"scope": "global",
-	"folder": null
+  "_id": "w2fHAdwUdylDVrI7",
+  "name": "夹壁",
+  "type": "script",
+  "img": "icons/svg/castle.svg",
+  "scope": "global",
+  "folder": null,
+  "ENG_name": "Clip Walls"
 }

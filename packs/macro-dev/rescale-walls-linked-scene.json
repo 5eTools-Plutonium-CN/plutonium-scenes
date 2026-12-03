@@ -1,8 +1,9 @@
 {
-	"_id": "LX5sCSVNsY8ZbuWW",
-	"name": "Rescale Walls - Linked Scene",
-	"type": "script",
-	"img": "icons/svg/bridge.svg",
-	"scope": "global",
-	"folder": null
+  "_id": "LX5sCSVNsY8ZbuWW",
+  "name": "Rescale Walls - Linked Scene",
+  "type": "script",
+  "img": "icons/svg/bridge.svg",
+  "scope": "global",
+  "folder": null,
+  "ENG_name": "Rescale Walls - Linked Scene"
 }

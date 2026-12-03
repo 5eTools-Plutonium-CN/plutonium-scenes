@@ -1,8 +1,9 @@
 {
-	"_id": "eEmmj0BmY7B8tfzc",
-	"name": "Rescale Walls - Basic - Decrement",
-	"type": "script",
-	"img": "icons/svg/downgrade.svg",
-	"scope": "global",
-	"folder": null
+  "_id": "eEmmj0BmY7B8tfzc",
+  "name": "调整墙壁 - 基础 - 递减",
+  "type": "script",
+  "img": "icons/svg/downgrade.svg",
+  "scope": "global",
+  "folder": null,
+  "ENG_name": "Rescale Walls - Basic - Decrement"
 }

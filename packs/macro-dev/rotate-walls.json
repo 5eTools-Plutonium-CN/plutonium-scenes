@@ -1,8 +1,9 @@
 {
-	"_id": "uIe35lXNWDNdM8QD",
-	"name": "Rotate Walls",
-	"type": "script",
-	"img": "icons/svg/portal.svg",
-	"scope": "global",
-	"folder": null
+  "_id": "uIe35lXNWDNdM8QD",
+  "name": "Rotate Walls",
+  "type": "script",
+  "img": "icons/svg/portal.svg",
+  "scope": "global",
+  "folder": null,
+  "ENG_name": "Rotate Walls"
 }

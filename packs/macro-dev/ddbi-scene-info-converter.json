@@ -1,8 +1,9 @@
 {
-	"_id": "P7tTaKOCRiEgsZmV",
-	"name": "DDBI Scene Info Converter",
-	"type": "script",
-	"img": "icons/svg/chest.svg",
-	"scope": "global",
-	"folder": null
+  "_id": "P7tTaKOCRiEgsZmV",
+  "name": "DDBI 场景信息转换器",
+  "type": "script",
+  "img": "icons/svg/chest.svg",
+  "scope": "global",
+  "folder": null,
+  "ENG_name": "DDBI Scene Info Converter"
 }
